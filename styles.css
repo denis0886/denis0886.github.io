@@ -674,3 +674,24 @@ a {
     flex-wrap: wrap;
   }
 }
+
+/* Project cards */
+#projects .pill-list {
+  margin: 12px 0;
+}
+
+#projects .card-body a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+#projects .card-body a:hover {
+  text-decoration: underline;
+}
+
+/* Experience: 2 columns on wide screens (4 roles) */
+@media (min-width: 961px) {
+  #experience .experience-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
