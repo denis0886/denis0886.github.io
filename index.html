@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Font: clean & simple -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -60,7 +60,7 @@
           <p class="hero-eyebrow">Full Stack Developer · React · Node.js · AI</p>
 
           <h1 class="hero-title">
-            Bring the Web to perfection.
+            I build web apps end to end <span class="accent">and now, AI agents.</span>
           </h1>
 
           <p class="hero-subtitle">
@@ -72,52 +72,16 @@
           </p>
 
           <div class="hero-actions">
-            <!-- Outline style for both -->
-            <a href="#experience" class="btn btn-outline">View Experience</a>
+            <a href="Denis_Khrenov_CV.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download CV</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
             <a href="#contact" class="btn btn-outline">Contact Me</a>
-
-            <!-- CV download selector + icon-only button -->
-            <div class="download-group">
-              <select
-                id="cvFormat"
-                class="download-select"
-                aria-label="Resume format"
-              >
-              <option value="pdf">CV (English, PDF)</option>
-              </select>
-              <button
-                type="button"
-                id="downloadCvBtn"
-                class="btn btn-ghost download-btn"
-                aria-label="Download CV"
-              >
-                <svg
-                  class="download-icon"
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M12 3a1 1 0 0 1 1 1v9.086l2.293-2.293a1 1 0 0 1 1.414 1.414l-4 4a1.002 1.002 0 0 1-1.414 0l-4-4A1 1 0 0 1 8.707 10.793L11 13.086V4a1 1 0 0 1 1-1z"
-                    fill="currentColor"
-                  />
-                  <path
-                    d="M5 17a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1z"
-                    fill="currentColor"
-                  />
-                </svg>
-                <span class="download-tooltip">Download CV</span>
-              </button>
-            </div>
           </div>
 
           <div class="hero-meta">
             <span>Based in Israel (Haifa)</span>
             <span>Open to Full Stack, AI &amp; Application Support roles</span>
             <span>
-              <a href="https://github.com/denis0886?tab=repositories" target="_blank" rel="noopener noreferrer">
-                GitHub Profile
-              </a>
+              <a href="https://github.com/denis0886" target="_blank" rel="noopener noreferrer">GitHub</a>
             </span>
           </div>
         </div>
@@ -435,33 +399,19 @@
           <div class="contact-grid">
             <div>
               <h3 class="contact-label">Email</h3>
-              <a class="contact-link" href="mailto:denis0886@gmail.com">denis0886@gmail.com</a>
+              <a class="contact-link" href="mailto:hi@deniskh.dev">hi@deniskh.dev</a>
             </div>
-
             <div>
               <h3 class="contact-label">Phone</h3>
-              <p class="contact-text">(+972) 054-659-4909</p>
+              <a class="contact-link" href="tel:+972546594909">(+972) 054-659-4909</a>
             </div>
-
             <div>
               <h3 class="contact-label">LinkedIn</h3>
-              <div class="contact-social">
-                <a href="https://www.linkedin.com/in/denis-khrenov-23815869/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="LinkedIn profile"
-                   class="linkedin-circle">
-                  <svg xmlns="http://www.w3.org/2000/svg"
-                       viewBox="0 0 24 24"
-                       width="20"
-                       height="20"
-                       aria-hidden="true">
-                    <circle cx="12" cy="12" r="11" fill="none" stroke="#38bdf8" stroke-width="1.4" />
-                    <path fill="#38bdf8"
-                          d="M9 17H6V10h3v7zM7.5 9C6.7 9 6 8.3 6 7.5S6.7 6 7.5 6 9 6.7 9 7.5 8.3 9 7.5 9zM18 17h-3v-3.6c0-.9-.3-1.5-1.2-1.5-.6 0-.9.4-1.1.7-.1.2-.1.6-.1.9V17h-3s.1-6.4 0-7h3v1c.4-.6 1-1.4 2.5-1.4 1.8 0 3 1.2 3 3.8V17z" />
-                  </svg>
-                </a>
-              </div>
+              <a class="contact-link" href="https://www.linkedin.com/in/denis-khrenov-23815869/" target="_blank" rel="noopener noreferrer">denis-khrenov</a>
+            </div>
+            <div>
+              <h3 class="contact-label">GitHub</h3>
+              <a class="contact-link" href="https://github.com/denis0886" target="_blank" rel="noopener noreferrer">denis0886</a>
             </div>
           </div>
         </div>
@@ -502,10 +452,6 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
-    // CV download
-    document.getElementById("downloadCvBtn").addEventListener("click", () => {
-      window.open("Denis_Khrenov_CV.pdf", "_blank");
-    });
   </script>
 
 </body>

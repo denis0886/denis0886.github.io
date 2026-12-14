@@ -695,3 +695,72 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ===== Refresh (Dec 2026) ===== */
+
+.hero-title {
+  font-size: 2.6rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.hero-title .accent {
+  display: block;
+  color: #38bdf8;
+}
+
+.btn-primary {
+  background: #38bdf8;
+  color: #020617;
+  border-color: #38bdf8;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #7dd3fc;
+  border-color: #7dd3fc;
+  color: #020617;
+}
+
+/* Softer skill tags: outline instead of solid */
+.pill-list li {
+  background: rgba(56, 189, 248, 0.08);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #bae6fd;
+}
+
+/* Cards: subtle lift on hover */
+.card {
+  border-color: #1e293b;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+  transform: translateY(-2px);
+}
+
+/* Contact: four even columns */
+.contact-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+}
+
+.contact-label {
+  margin: 0 0 6px;
+}
+
+@media (max-width: 960px) {
+  .contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
